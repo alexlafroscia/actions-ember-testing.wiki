@@ -1,5 +1,3 @@
-# `actions-ember-testing`
-
 This GitHub Action provides the ability to run your Ember tests in Google Chrome. It should work out of the box with the `testem.js` configuration provided by the Ember CLI
 
 ## Basic Setup
