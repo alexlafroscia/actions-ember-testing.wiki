@@ -49,3 +49,9 @@ action "Run ember tests" {
 ```
 
 The only difference from the previous example is that the Action run on the `Install Dependencies` step uses the official `npm` action to install the dependencies, rather than one that wraps `yarn`.
+
+## Advanced Setup
+
+Want slightly more than just the basic setup? Check out the following docs for examples of more powerful things you can do with GitHub Actions!
+
+- [Parallel Linting](https://github.com/alexlafroscia/actions-ember-testing/wiki/Parallel-Linting)
