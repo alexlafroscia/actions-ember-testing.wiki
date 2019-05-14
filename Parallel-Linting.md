@@ -1,5 +1,3 @@
-# Parallel Linting
-
 One of the nice features of working with GitHub Actions is the ability to break your workflow into multiple steps and easily define which of those are safe to run in parallel. A common pattern within an Ember application, for example, might be to run the linting of your JavaScript and Handlebars files in parallel, after your dependencies have been installed, and then proceed to running your tests only if both linting steps are complete.
 
 ![Example Workflow](https://github.com/alexlafroscia/actions-ember-testing/blob/master/docs/workflow-parallel-linting.png)
