@@ -31,7 +31,7 @@ Which says that on `push`, you'll run the Action called `Run Tests`. It has a de
 
 If you want to install your dependencies through `npm` instead of `yarn`, you can define your workflow like this instead:
 
-```ccl
+```hcl
 workflow "Test and deploy" {
   on = "push"
   resolves = ["Run ember tests"]
